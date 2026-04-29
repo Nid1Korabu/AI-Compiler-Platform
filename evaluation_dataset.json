@@ -1,0 +1,15 @@
+{
+  "real_prompts": [
+    "Build a CRM with login, contacts, and dashboard.",
+    "A fitness app to track daily calories and steps."
+  ],
+  "edge_cases": [
+    { "type": "vague", "prompt": "Make a website." },
+    { "type": "conflicting", "prompt": "An app that is strictly private but everyone can see everything." }
+  ],
+  "tracking_metrics": {
+    "success_rate": "Target 95%",
+    "average_retries": "Target < 0.5 per request",
+    "latency": "Goal < 10s total"
+  }
+}
